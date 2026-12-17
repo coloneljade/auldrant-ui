@@ -229,7 +229,7 @@ A `Route` outside a `Router` renders based on location alone — no exclusive ma
 | `Icon`     | Renders a library icon by semantic name. Always `aria-hidden="true"`. | `name` (`IconName`), `class?` |
 | `IconName` | Enum of all icons exposed by the library                              | —                             |
 
-`IconName` members are named for what the icon means (`dismiss`, `expand`, `selected`), not for the picture that currently represents it, so the picture can change without breaking your code.
+`IconName` members are named for what the icon means (`dismiss`, `expand`, `accept`), not for the picture that currently represents it, so the picture can change without breaking your code.
 
 Default size is `1em × 1em`. Override via `class`. Never import lucide-preact directly — use `Icon` so icon swaps require only one file change.
 

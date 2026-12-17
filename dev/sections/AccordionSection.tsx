@@ -48,7 +48,7 @@ export const AccordionSection: FunctionComponent = () => (
 			<AccordionItem id="icon-status" label="Status" icon={IconName.info} defaultOpen>
 				<p>Informational status message.</p>
 			</AccordionItem>
-			<AccordionItem id="icon-warnings" label="Warnings" icon={IconName.warning}>
+			<AccordionItem id="icon-warnings" label="Warnings" icon={IconName.warn}>
 				<p>Warning details.</p>
 			</AccordionItem>
 			<AccordionItem id="icon-settings" label="Settings" icon={IconName.settings}>

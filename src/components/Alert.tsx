@@ -49,7 +49,7 @@ interface IAlertProps extends IBaseProps {
 const variantIcon: { [key in AlertVariant]: IconName } = {
 	[AlertVariant.info]: IconName.info,
 	[AlertVariant.success]: IconName.success,
-	[AlertVariant.warning]: IconName.warning,
+	[AlertVariant.warning]: IconName.warn,
 	[AlertVariant.error]: IconName.error,
 };
 

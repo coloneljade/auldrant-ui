@@ -74,7 +74,7 @@ const DataCheckbox: FunctionComponent<IDataCheckboxProps> = (props) => {
 				aria-describedby={ariaDescribedby}
 				onChange={onChange && ((e) => onChange((e.target as HTMLInputElement).checked))}
 			/>
-			<Icon name={IconName.selected} class={styles.checkIcon} />
+			<Icon name={IconName.accept} class={styles.checkIcon} />
 			{children}
 		</label>
 	);

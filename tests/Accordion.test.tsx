@@ -550,7 +550,7 @@ describe('Accordion', () => {
 			// Arrange
 			const { getByRole } = render(
 				<Accordion>
-					<AccordionItem id="security" label="Security" icon={IconName.warning}>
+					<AccordionItem id="security" label="Security" icon={IconName.warn}>
 						Content
 					</AccordionItem>
 				</Accordion>
