@@ -19,23 +19,28 @@ import {
 } from 'lucide-preact';
 import type { FunctionComponent } from 'preact';
 
-/** All icons exposed by the library. Add to this enum when introducing a new icon. */
+/**
+ * All icons exposed by the library. Add to this enum when introducing a new icon.
+ *
+ * Members are named for what the icon means to the user (`dismiss`, `expand`), never for
+ * the picture that currently represents it (`x`, `chevronDown`) — the picture may change.
+ */
 export enum IconName {
-	check = 'check',
-	chevronDown = 'chevronDown',
 	dismiss = 'dismiss',
 	error = 'error',
+	expand = 'expand',
 	file = 'file',
 	hidePassword = 'hidePassword',
 	info = 'info',
-	rocket = 'rocket',
+	launch = 'launch',
+	quickAction = 'quickAction',
 	search = 'search',
+	selected = 'selected',
 	settings = 'settings',
 	showPassword = 'showPassword',
 	success = 'success',
 	upload = 'upload',
 	warning = 'warning',
-	zap = 'zap',
 }
 
 /** Props for {@link Icon}. Also serves as the base type for icon props across library components. */
@@ -53,21 +58,21 @@ export interface IIconProps {
 // Uses `satisfies` for the key check while preserving inferred LucideIcon types,
 // avoiding `exactOptionalPropertyTypes` conflicts with ComponentType<T>.
 const iconMap = {
-	[IconName.check]: Check,
-	[IconName.chevronDown]: ChevronDown,
 	[IconName.dismiss]: X,
 	[IconName.error]: XCircle,
+	[IconName.expand]: ChevronDown,
 	[IconName.file]: File,
 	[IconName.hidePassword]: EyeOff,
 	[IconName.info]: Info,
-	[IconName.rocket]: Rocket,
+	[IconName.launch]: Rocket,
+	[IconName.quickAction]: Zap,
 	[IconName.search]: Search,
+	[IconName.selected]: Check,
 	[IconName.settings]: Settings,
 	[IconName.showPassword]: Eye,
 	[IconName.success]: CheckCircle,
 	[IconName.upload]: Upload,
 	[IconName.warning]: TriangleAlert,
-	[IconName.zap]: Zap,
 } satisfies { [key in IconName]: unknown };
 
 /**

@@ -27,7 +27,7 @@ export const TabsSection: FunctionComponent = () => (
 			<Tab id="settings" label="Settings" icon={IconName.settings}>
 				<p>Settings panel.</p>
 			</Tab>
-			<Tab id="quick" label="Quick actions" icon={IconName.zap}>
+			<Tab id="quick" label="Quick actions" icon={IconName.quickAction}>
 				<p>Quick actions panel.</p>
 			</Tab>
 		</TabGroup>

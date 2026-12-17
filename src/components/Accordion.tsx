@@ -194,7 +194,7 @@ const Accordion: FunctionComponent<IAccordionProps> = (props) => {
 								{icon ? <Icon name={icon} class={styles.accordionTriggerLeadIcon} /> : null}
 								{label}
 								<span class={styles.accordionTriggerIcon} aria-hidden="true">
-									<Icon name={IconName.chevronDown} />
+									<Icon name={IconName.expand} />
 								</span>
 							</button>
 						</HeadingTag>

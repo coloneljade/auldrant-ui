@@ -230,7 +230,7 @@ const Dropdown: FunctionComponent<IDropdownProps> = (props) => {
 				onKeyDown={handleTriggerKeyDown}
 			>
 				{trigger}
-				<Icon name={IconName.chevronDown} class={styles.dropdownTriggerIcon} />
+				<Icon name={IconName.expand} class={styles.dropdownTriggerIcon} />
 			</button>
 
 			<div

@@ -29,7 +29,7 @@ const Toggle: FunctionComponent<IToggleProps> = (props) => {
 			class={cx(styles.toggle, className)}
 			onClick={() => onChange?.(!checked)}
 		>
-			<Icon name={IconName.check} class={styles.toggleThumb} />
+			<Icon name={IconName.selected} class={styles.toggleThumb} />
 			{label}
 		</button>
 	);
