@@ -30,7 +30,7 @@ interface IToastProps extends IBaseProps {
 const variantIcon: { [key in ToastVariant]: IconName } = {
 	[ToastVariant.info]: IconName.info,
 	[ToastVariant.success]: IconName.success,
-	[ToastVariant.warning]: IconName.warning,
+	[ToastVariant.warning]: IconName.warn,
 	[ToastVariant.error]: IconName.error,
 };
 

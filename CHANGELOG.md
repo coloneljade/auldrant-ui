@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [3.0.0] - 2026-12-17
+
+### Added
+
+- Name icons by meaning ([#184](https://github.com/coloneljade/auldrant-ui/pull/184))
+- Expand icon set to 50 ([#184](https://github.com/coloneljade/auldrant-ui/pull/184))
+- Refine icon names ([#184](https://github.com/coloneljade/auldrant-ui/pull/184))
+- Add portal icons, one name per picture ([#184](https://github.com/coloneljade/auldrant-ui/pull/184))
+
+### Fixed
+
+- Lock icon ([#184](https://github.com/coloneljade/auldrant-ui/pull/184))
+
 ## [2.3.3] - 2026-12-17
 
 ### Fixed

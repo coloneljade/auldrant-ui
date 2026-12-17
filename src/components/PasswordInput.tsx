@@ -80,7 +80,7 @@ const PasswordInput: FunctionComponent<IPasswordInputProps> = (props) => {
 							visible.value = !visible.value;
 						}}
 					>
-						<Icon name={visible.value ? IconName.hidePassword : IconName.showPassword} />
+						<Icon name={visible.value ? IconName.hide : IconName.show} />
 					</button>
 				</Tooltip>
 			</div>

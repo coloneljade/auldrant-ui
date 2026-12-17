@@ -30,6 +30,7 @@ import { DialogSection } from './sections/DialogSection';
 import { DropdownSection } from './sections/DropdownSection';
 import { FileInputSection } from './sections/FileInputSection';
 import { FormDemo } from './sections/FormDemo';
+import { IconSection } from './sections/IconSection';
 import { InputSection } from './sections/InputSection';
 import { LinkSection } from './sections/LinkSection';
 import { ModalSection } from './sections/ModalSection';
@@ -70,6 +71,7 @@ const ALL_SECTIONS: { key: string; Section: FunctionComponent }[] = [
 	{ key: 'progress', Section: ProgressSection },
 	{ key: 'badge', Section: BadgeSection },
 	{ key: 'chip', Section: ChipSection },
+	{ key: 'icon', Section: IconSection },
 	{ key: 'card', Section: CardSection },
 	{ key: 'section', Section: SectionDemo },
 	{ key: 'table', Section: TableSection },
@@ -209,6 +211,7 @@ export const TestPage: FunctionComponent = () => {
 										<ProgressSection />
 										<BadgeSection />
 										<ChipSection />
+										<IconSection />
 									</Tab>
 									<Tab id="layout" label="Layout">
 										<CardSection />
