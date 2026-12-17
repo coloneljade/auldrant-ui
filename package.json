@@ -91,7 +91,7 @@
   },
   "peerDependencies": {
     "@preact/signals": "^2.10.0",
-    "preact": "^10.29.8 || ^11.3.0"
+    "preact": "^11.3.0"
   },
   "dependencies": {
     "lucide-preact": "^1.93.0"
