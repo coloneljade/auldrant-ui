@@ -13,7 +13,7 @@ jobs:
     with:
       pr-number: ${{ github.event.pull_request.number }}
       pr-sha: ${{ github.event.pull_request.head.sha }}
-      version-file: 'package.json'
+      version-file: "package.json"
     secrets:
       client-id: ${{ secrets.MERGE_CLIENT_ID }}
       private-key: ${{ secrets.MERGE_APP_PRIVATE_KEY }}

@@ -20,6 +20,15 @@
 	border-bottom: 1px solid var(--aui-color-border);
 }
 
+.header-cell {
+	font-weight: bold;
+	color: var(--aui-color-text);
+}
+
+.cell {
+	color: var(--aui-color-text);
+}
+
 .head {
 	background: var(--aui-color-surface);
 	border-bottom: 2px solid var(--aui-color-border);
@@ -27,11 +36,6 @@
 
 .head .header-cell {
 	border-bottom: none;
-}
-
-.header-cell {
-	font-weight: bold;
-	color: var(--aui-color-text);
 }
 
 .cell {

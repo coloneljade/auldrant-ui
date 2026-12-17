@@ -1,17 +1,11 @@
 import type { IBaseProps } from '@internal/types';
 import styles from '@styles/DataInput.module.css';
 import { cx } from '@utils';
-import type { FunctionComponent } from 'preact';
+import type { FunctionComponent, InputHTMLAttributes, TargetedEvent } from 'preact';
 
 /** Text-shaped input types supported by the {@link DataInput} primitive's text variant. */
 export type DataInputTextType =
-	| 'text'
-	| 'email'
-	| 'url'
-	| 'tel'
-	| 'date'
-	| 'time'
-	| 'datetime-local';
+	'text' | 'email' | 'url' | 'tel' | 'date' | 'time' | 'datetime-local';
 
 /** Input types supported by the {@link DataInput} primitive. */
 export type DataInputType = DataInputTextType | 'number';
@@ -152,18 +146,19 @@ const DataInput: FunctionComponent<IDataInputProps> = (props) => {
 	}
 
 	const { type = 'text', value, maxLength, pattern, autocomplete, inputMode, onInput } = props;
-	return (
-		<input
-			{...commonAttrs}
-			type={type}
-			value={value}
-			maxLength={maxLength}
-			pattern={pattern}
-			autoComplete={autocomplete ?? autocompleteByType[type]}
-			inputMode={inputMode}
-			onInput={onInput && ((e) => onInput((e.target as HTMLInputElement).value))}
-		/>
-	);
+
+	const textAttrs = {
+		...commonAttrs,
+		type,
+		value,
+		maxLength,
+		pattern,
+		autoComplete: autocomplete ?? autocompleteByType[type],
+		inputMode,
+		onInput: onInput && ((e: TargetedEvent<HTMLInputElement>) => onInput(e.currentTarget.value)),
+	} as InputHTMLAttributes<HTMLInputElement>;
+
+	return <input {...textAttrs} />;
 };
 
 export default DataInput;

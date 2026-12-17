@@ -14,8 +14,8 @@ interface IDraggableResult {
  * Sets `--drag-x` and `--drag-y` CSS custom properties on the container.
  */
 function useDraggable(
-	handleRef: RefObject<HTMLElement>,
-	containerRef: RefObject<HTMLElement>,
+	handleRef: RefObject<HTMLElement | null>,
+	containerRef: RefObject<HTMLElement | null>,
 	enabled: boolean
 ): IDraggableResult {
 	const isDragging = useSignal(false);

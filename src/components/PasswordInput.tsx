@@ -49,6 +49,9 @@ const PasswordInput: FunctionComponent<IPasswordInputProps> = (props) => {
 	const id = useId();
 	const errorId = `${id}-error`;
 	const visible = useSignal(false);
+	const inputTypeProps = visible.value
+		? ({ type: 'text' } as const)
+		: ({ type: 'password' } as const);
 
 	return (
 		<FormField label={label} required={required} error={error} inputId={id} class={className}>
@@ -56,7 +59,7 @@ const PasswordInput: FunctionComponent<IPasswordInputProps> = (props) => {
 				<input
 					class={styles.input}
 					id={id}
-					type={visible.value ? 'text' : 'password'}
+					{...inputTypeProps}
 					name={name}
 					value={value}
 					placeholder={placeholder}

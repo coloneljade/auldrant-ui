@@ -100,12 +100,12 @@ The test page is excluded from the library build — it's purely a dev tool.
 
 Before submitting, all of these must pass:
 
-| Command | What It Checks |
-|---------|----------------|
-| `bun run check` | Biome lint + format |
+| Command             | What It Checks         |
+| ------------------- | ---------------------- |
+| `bun run check`     | Biome lint + format    |
 | `bun run typecheck` | TypeScript strict mode |
-| `bun run test` | bun:test suite |
-| `bun run build` | Vite library build |
+| `bun run test`      | bun:test suite         |
+| `bun run build`     | Vite library build     |
 
 ### Review Process
 

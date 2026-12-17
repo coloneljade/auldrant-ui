@@ -276,7 +276,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 - fix(ci): add workflow_dispatch trigger and update publish condition ([#71](https://github.com/coloneljade/auldrant-ui/pull/71))
 
-
 ## [0.12.0] - 2026-03-08
 
 ### Changed
