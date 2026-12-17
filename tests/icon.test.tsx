@@ -12,6 +12,23 @@ describe('Icon', () => {
 		}
 	});
 
+	it('gives every picture exactly one name', () => {
+		// Arrange
+		const namesByPicture = new Map<string, IconName[]>();
+
+		// Act
+		for (const name of Object.values(IconName)) {
+			const { container, unmount } = render(<Icon name={name} />);
+			const picture = container.querySelector('svg')?.innerHTML ?? '';
+			namesByPicture.set(picture, [...(namesByPicture.get(picture) ?? []), name]);
+			unmount();
+		}
+		const shared = [...namesByPicture.values()].filter((names) => names.length > 1);
+
+		// Assert
+		expect(shared).toEqual([]);
+	});
+
 	it('has aria-hidden="true"', () => {
 		// Act
 		const { container } = render(<Icon name={IconName.info} />);
